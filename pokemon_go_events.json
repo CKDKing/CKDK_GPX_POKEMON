@@ -1,8 +1,22 @@
 {
-  "scan_timestamp": "2026-12-01T09:49:33.172019",
-  "scan_date": "2026-12-01",
-  "total": 52,
+  "scan_timestamp": "2026-12-02T16:41:04.180488",
+  "scan_date": "2026-12-02",
+  "total": 53,
   "events": [
+    {
+      "region": "🇹🇷 土耳其",
+      "region_code": "tr",
+      "event_name": "Uxie, Mesprit i Azelf debiutują w formie Dynamax, wyłaniając się z zapomnianych odmętów!",
+      "start_date": "2026-10-24",
+      "end_date": null,
+      "status": "active",
+      "url": "https://pokemongo.com/tr/news/dynamax-uxie-mesprit-azelf-max-battle-day-2026",
+      "article_slug": "dynamax-uxie-mesprit-azelf-max-battle-day-2026",
+      "found_in_regions": [
+        "pl",
+        "tr"
+      ]
+    },
     {
       "region": "🇺🇸 英文",
       "region_code": "en",
@@ -151,10 +165,24 @@
       ]
     },
     {
+      "region": "🇯🇵 日本",
+      "region_code": "ja",
+      "event_name": "「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて",
+      "start_date": "2026-12-02",
+      "end_date": null,
+      "status": "active",
+      "url": "https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update",
+      "article_slug": "gowildarea-global-2026-osaka-gameplay-update",
+      "found_in_regions": [
+        "en",
+        "ja"
+      ]
+    },
+    {
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Party Everywhere You GO with Party Play!",
-      "start_date": "2026-12-01",
+      "start_date": "2026-12-02",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/partyplay",
@@ -167,7 +195,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Отпразднуйте Китайский Новый год 2022, приняв участие в праздничном событии Pokémon GO",
-      "start_date": "2026-12-01",
+      "start_date": "2026-12-02",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/lunar-new-year-event-2022",
@@ -180,7 +208,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Дневники разработчика: Сезон наследия",
-      "start_date": "2026-12-01",
+      "start_date": "2026-12-02",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/devdiary-dec2021-seasonofheritage",
@@ -193,7 +221,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Встречайте 2022 год с новогодним событием!",
-      "start_date": "2026-12-01",
+      "start_date": "2026-12-02",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/new-year-2022",
@@ -206,7 +234,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Meet notable Trainers during Pokémon GO Fest 2024 in Madrid and New York City",
-      "start_date": "2026-12-04",
+      "start_date": "2026-12-05",
       "end_date": null,
       "status": "upcoming",
       "url": "https://pokemongo.com/ru/news/notable-trainer-meet-greet-go-fest-2024",
@@ -219,13 +247,26 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Тур Pokémon GO: Джото — специальный квест и многое другое!",
-      "start_date": "2026-12-04",
+      "start_date": "2026-12-05",
       "end_date": null,
       "status": "upcoming",
       "url": "https://pokemongo.com/ru/news/pokemongotour-johto-research",
       "article_slug": "pokemongotour-johto-research",
       "found_in_regions": [
         "ru"
+      ]
+    },
+    {
+      "region": "🇧🇷 巴西",
+      "region_code": "pt_br",
+      "event_name": "Celebrem os 10 anos do Pokémon GO em nosso estande na CCXP 2026!",
+      "start_date": "2026-12-06",
+      "end_date": null,
+      "status": "upcoming",
+      "url": "https://pokemongo.com/pt_br/news/pokemon-go-at-ccxp2026",
+      "article_slug": "pokemon-go-at-ccxp2026",
+      "found_in_regions": [
+        "pt_br"
       ]
     },
     {
@@ -316,7 +357,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Раскрыты высший теневой Лугиа и высший теневой Хо-Ох!",
-      "start_date": "2027-02-01",
+      "start_date": "2027-02-02",
       "end_date": null,
       "status": "upcoming",
       "url": "https://pokemongo.com/ru/news/apex-reveal",
@@ -333,20 +374,6 @@
       "end_date": null,
       "status": "unknown",
       "url": "https://pokemongo.com/en/news/gowildarea-global-2026-osaka-gameplay-update",
-      "article_slug": "gowildarea-global-2026-osaka-gameplay-update",
-      "found_in_regions": [
-        "en",
-        "ja"
-      ]
-    },
-    {
-      "region": "🇯🇵 日本",
-      "region_code": "ja",
-      "event_name": "「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて",
-      "start_date": null,
-      "end_date": null,
-      "status": "unknown",
-      "url": "https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update",
       "article_slug": "gowildarea-global-2026-osaka-gameplay-update",
       "found_in_regions": [
         "en",
@@ -377,22 +404,7 @@
       "url": "https://pokemongo.com/pl/news/minior-meteor-showers-2026",
       "article_slug": "minior-meteor-showers-2026",
       "found_in_regions": [
-        "pl",
-        "tr"
-      ]
-    },
-    {
-      "region": "🇹🇷 土耳其",
-      "region_code": "tr",
-      "event_name": "Odkrywajcie świat w blasku gwiazd podczas deszczów meteorów, aby mieć szansę na spotkanie z Miniorem!",
-      "start_date": null,
-      "end_date": null,
-      "status": "unknown",
-      "url": "https://pokemongo.com/tr/news/minior-meteor-showers-2026",
-      "article_slug": "minior-meteor-showers-2026",
-      "found_in_regions": [
-        "pl",
-        "tr"
+        "pl"
       ]
     },
     {
