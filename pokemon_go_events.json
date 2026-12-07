@@ -1,6 +1,6 @@
 {
-  "scan_timestamp": "2026-12-06T02:11:41.623766",
-  "scan_date": "2026-12-06",
+  "scan_timestamp": "2026-12-07T02:23:25.476425",
+  "scan_date": "2026-12-07",
   "total": 54,
   "events": [
     {
@@ -151,20 +151,6 @@
       ]
     },
     {
-      "region": "🇯🇵 日本",
-      "region_code": "ja",
-      "event_name": "「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて",
-      "start_date": "2026-12-06",
-      "end_date": null,
-      "status": "active",
-      "url": "https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update",
-      "article_slug": "gowildarea-global-2026-osaka-gameplay-update",
-      "found_in_regions": [
-        "en",
-        "ja"
-      ]
-    },
-    {
       "region": "🇧🇷 巴西",
       "region_code": "pt_br",
       "event_name": "Celebrem os 10 anos do Pokémon GO em nosso estande na CCXP 2026!",
@@ -178,55 +164,17 @@
       ]
     },
     {
-      "region": "🇷🇺 俄羅斯",
-      "region_code": "ru",
-      "event_name": "Party Everywhere You GO with Party Play!",
-      "start_date": "2026-12-06",
+      "region": "🇯🇵 日本",
+      "region_code": "ja",
+      "event_name": "「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて",
+      "start_date": "2026-12-07",
       "end_date": null,
       "status": "active",
-      "url": "https://pokemongo.com/ru/news/partyplay",
-      "article_slug": "partyplay",
+      "url": "https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update",
+      "article_slug": "gowildarea-global-2026-osaka-gameplay-update",
       "found_in_regions": [
-        "ru"
-      ]
-    },
-    {
-      "region": "🇷🇺 俄羅斯",
-      "region_code": "ru",
-      "event_name": "Отпразднуйте Китайский Новый год 2022, приняв участие в праздничном событии Pokémon GO",
-      "start_date": "2026-12-06",
-      "end_date": null,
-      "status": "active",
-      "url": "https://pokemongo.com/ru/news/lunar-new-year-event-2022",
-      "article_slug": "lunar-new-year-event-2022",
-      "found_in_regions": [
-        "ru"
-      ]
-    },
-    {
-      "region": "🇷🇺 俄羅斯",
-      "region_code": "ru",
-      "event_name": "Дневники разработчика: Сезон наследия",
-      "start_date": "2026-12-06",
-      "end_date": null,
-      "status": "active",
-      "url": "https://pokemongo.com/ru/news/devdiary-dec2021-seasonofheritage",
-      "article_slug": "devdiary-dec2021-seasonofheritage",
-      "found_in_regions": [
-        "ru"
-      ]
-    },
-    {
-      "region": "🇷🇺 俄羅斯",
-      "region_code": "ru",
-      "event_name": "Встречайте 2022 год с новогодним событием!",
-      "start_date": "2026-12-06",
-      "end_date": null,
-      "status": "active",
-      "url": "https://pokemongo.com/ru/news/new-year-2022",
-      "article_slug": "new-year-2022",
-      "found_in_regions": [
-        "ru"
+        "en",
+        "ja"
       ]
     },
     {
@@ -235,7 +183,7 @@
       "event_name": "Aproveitem o verão deste lado do mundo com Pokémon tipo Água!",
       "start_date": "2026-12-07",
       "end_date": "2027-01-31",
-      "status": "upcoming",
+      "status": "active",
       "url": "https://pokemongo.com/en/news/pokemon-go-summer-splash-2026",
       "article_slug": "pokemon-go-summer-splash-2026",
       "found_in_regions": [
@@ -250,7 +198,7 @@
       "event_name": "Aproveitem o verão deste lado do mundo com Pokémon tipo Água!",
       "start_date": "2026-12-07",
       "end_date": "2027-01-31",
-      "status": "upcoming",
+      "status": "active",
       "url": "https://pokemongo.com/es_mx/news/pokemon-go-summer-splash-2026",
       "article_slug": "pokemon-go-summer-splash-2026",
       "found_in_regions": [
@@ -265,7 +213,7 @@
       "event_name": "Aproveitem o verão deste lado do mundo com Pokémon tipo Água!",
       "start_date": "2026-12-07",
       "end_date": "2027-01-31",
-      "status": "upcoming",
+      "status": "active",
       "url": "https://pokemongo.com/pt_br/news/pokemon-go-summer-splash-2026",
       "article_slug": "pokemon-go-summer-splash-2026",
       "found_in_regions": [
@@ -277,12 +225,12 @@
     {
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
-      "event_name": "Meet notable Trainers during Pokémon GO Fest 2024 in Madrid and New York City",
-      "start_date": "2026-12-09",
+      "event_name": "Party Everywhere You GO with Party Play!",
+      "start_date": "2026-12-07",
       "end_date": null,
-      "status": "upcoming",
-      "url": "https://pokemongo.com/ru/news/notable-trainer-meet-greet-go-fest-2024",
-      "article_slug": "notable-trainer-meet-greet-go-fest-2024",
+      "status": "active",
+      "url": "https://pokemongo.com/ru/news/partyplay",
+      "article_slug": "partyplay",
       "found_in_regions": [
         "ru"
       ]
@@ -290,12 +238,38 @@
     {
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
-      "event_name": "Тур Pokémon GO: Джото — специальный квест и многое другое!",
-      "start_date": "2026-12-09",
+      "event_name": "Отпразднуйте Китайский Новый год 2022, приняв участие в праздничном событии Pokémon GO",
+      "start_date": "2026-12-07",
       "end_date": null,
-      "status": "upcoming",
-      "url": "https://pokemongo.com/ru/news/pokemongotour-johto-research",
-      "article_slug": "pokemongotour-johto-research",
+      "status": "active",
+      "url": "https://pokemongo.com/ru/news/lunar-new-year-event-2022",
+      "article_slug": "lunar-new-year-event-2022",
+      "found_in_regions": [
+        "ru"
+      ]
+    },
+    {
+      "region": "🇷🇺 俄羅斯",
+      "region_code": "ru",
+      "event_name": "Дневники разработчика: Сезон наследия",
+      "start_date": "2026-12-07",
+      "end_date": null,
+      "status": "active",
+      "url": "https://pokemongo.com/ru/news/devdiary-dec2021-seasonofheritage",
+      "article_slug": "devdiary-dec2021-seasonofheritage",
+      "found_in_regions": [
+        "ru"
+      ]
+    },
+    {
+      "region": "🇷🇺 俄羅斯",
+      "region_code": "ru",
+      "event_name": "Встречайте 2022 год с новогодним событием!",
+      "start_date": "2026-12-07",
+      "end_date": null,
+      "status": "active",
+      "url": "https://pokemongo.com/ru/news/new-year-2022",
+      "article_slug": "new-year-2022",
       "found_in_regions": [
         "ru"
       ]
@@ -339,6 +313,32 @@
       "found_in_regions": [
         "en",
         "id"
+      ]
+    },
+    {
+      "region": "🇷🇺 俄羅斯",
+      "region_code": "ru",
+      "event_name": "Meet notable Trainers during Pokémon GO Fest 2024 in Madrid and New York City",
+      "start_date": "2026-12-10",
+      "end_date": null,
+      "status": "upcoming",
+      "url": "https://pokemongo.com/ru/news/notable-trainer-meet-greet-go-fest-2024",
+      "article_slug": "notable-trainer-meet-greet-go-fest-2024",
+      "found_in_regions": [
+        "ru"
+      ]
+    },
+    {
+      "region": "🇷🇺 俄羅斯",
+      "region_code": "ru",
+      "event_name": "Тур Pokémon GO: Джото — специальный квест и многое другое!",
+      "start_date": "2026-12-10",
+      "end_date": null,
+      "status": "upcoming",
+      "url": "https://pokemongo.com/ru/news/pokemongotour-johto-research",
+      "article_slug": "pokemongotour-johto-research",
+      "found_in_regions": [
+        "ru"
       ]
     },
     {
@@ -386,7 +386,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Раскрыты высший теневой Лугиа и высший теневой Хо-Ох!",
-      "start_date": "2027-02-06",
+      "start_date": "2027-02-07",
       "end_date": null,
       "status": "upcoming",
       "url": "https://pokemongo.com/ru/news/apex-reveal",

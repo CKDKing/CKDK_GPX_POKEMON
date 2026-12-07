@@ -81784,3 +81784,572 @@
 2026-12-06 02:11:41 [INFO    ]   JSON  → pokemon_go_events.json
 2026-12-06 02:11:41 [INFO    ]   MD    → pokemon_go_events.md
 2026-12-06 02:11:41 [INFO    ] ✅ 掃描完成
+
+─────────────────────────────────────────────────────────────────
+  掃描開始：2026-12-07 02:18:34
+─────────────────────────────────────────────────────────────────
+2026-12-07 02:18:34 [INFO    ] Pokémon GO Events Scanner 啟動
+2026-12-07 02:18:34 [INFO    ] =================================================================
+2026-12-07 02:18:34 [INFO    ]   Pokémon GO Regional Events Scanner  |  2026-12-07
+2026-12-07 02:18:34 [INFO    ]   掃描 16 個地區  |  REGIONAL_THRESHOLD = 4
+2026-12-07 02:18:34 [INFO    ] =================================================================
+2026-12-07 02:18:34 [INFO    ] 【Phase 1】蒐集各地區新聞頁文章 slug
+2026-12-07 02:18:34 [INFO    ]   🇹🇼 台灣        →  https://pokemongo.com/zh_hant/news
+2026-12-07 02:18:35 [DEBUG   ]     OK 72,577 chars : https://pokemongo.com/zh_hant/news
+2026-12-07 02:18:37 [INFO    ]     找到 30 篇文章
+2026-12-07 02:18:37 [INFO    ]   🇯🇵 日本        →  https://pokemongo.com/ja/news
+2026-12-07 02:18:37 [DEBUG   ]     OK 72,760 chars : https://pokemongo.com/ja/news
+2026-12-07 02:18:39 [INFO    ]     找到 30 篇文章
+2026-12-07 02:18:39 [INFO    ]   🇰🇷 韓國        →  https://pokemongo.com/ko/news
+2026-12-07 02:18:39 [DEBUG   ]     OK 73,061 chars : https://pokemongo.com/ko/news
+2026-12-07 02:18:42 [INFO    ]     找到 30 篇文章
+2026-12-07 02:18:42 [INFO    ]   🇹🇭 泰國        →  https://pokemongo.com/th/news
+2026-12-07 02:18:42 [DEBUG   ]     OK 74,919 chars : https://pokemongo.com/th/news
+2026-12-07 02:18:44 [INFO    ]     找到 30 篇文章
+2026-12-07 02:18:44 [INFO    ]   🇮🇩 印尼        →  https://pokemongo.com/id/news
+2026-12-07 02:18:47 [DEBUG   ]     OK 75,371 chars : https://pokemongo.com/id/news
+2026-12-07 02:18:49 [INFO    ]     找到 30 篇文章
+2026-12-07 02:18:49 [INFO    ]   🇮🇳 印度        →  https://pokemongo.com/hi/news
+2026-12-07 02:18:49 [DEBUG   ]     OK 75,099 chars : https://pokemongo.com/hi/news
+2026-12-07 02:18:51 [INFO    ]     找到 30 篇文章
+2026-12-07 02:18:51 [INFO    ]   🇧🇷 巴西        →  https://pokemongo.com/pt_br/news
+2026-12-07 02:18:52 [DEBUG   ]     OK 76,154 chars : https://pokemongo.com/pt_br/news
+2026-12-07 02:18:54 [INFO    ]     找到 30 篇文章
+2026-12-07 02:18:54 [INFO    ]   🌎 拉丁美洲      →  https://pokemongo.com/es_mx/news
+2026-12-07 02:18:54 [DEBUG   ]     OK 76,612 chars : https://pokemongo.com/es_mx/news
+2026-12-07 02:18:56 [INFO    ]     找到 30 篇文章
+2026-12-07 02:18:56 [INFO    ]   🇺🇸 英文        →  https://pokemongo.com/en/news
+2026-12-07 02:18:57 [DEBUG   ]     OK 75,056 chars : https://pokemongo.com/en/news
+2026-12-07 02:18:59 [INFO    ]     找到 30 篇文章
+2026-12-07 02:18:59 [INFO    ]   🇫🇷 法國        →  https://pokemongo.com/fr/news
+2026-12-07 02:18:59 [DEBUG   ]     OK 76,421 chars : https://pokemongo.com/fr/news
+2026-12-07 02:19:01 [INFO    ]     找到 30 篇文章
+2026-12-07 02:19:01 [INFO    ]   🇩🇪 德國        →  https://pokemongo.com/de/news
+2026-12-07 02:19:01 [DEBUG   ]     OK 75,592 chars : https://pokemongo.com/de/news
+2026-12-07 02:19:03 [INFO    ]     找到 30 篇文章
+2026-12-07 02:19:03 [INFO    ]   🇮🇹 義大利       →  https://pokemongo.com/it/news
+2026-12-07 02:19:04 [DEBUG   ]     OK 75,992 chars : https://pokemongo.com/it/news
+2026-12-07 02:19:06 [INFO    ]     找到 30 篇文章
+2026-12-07 02:19:06 [INFO    ]   🇪🇸 西班牙       →  https://pokemongo.com/es/news
+2026-12-07 02:19:07 [DEBUG   ]     OK 76,165 chars : https://pokemongo.com/es/news
+2026-12-07 02:19:09 [INFO    ]     找到 30 篇文章
+2026-12-07 02:19:09 [INFO    ]   🇵🇱 波蘭        →  https://pokemongo.com/pl/news
+2026-12-07 02:19:09 [DEBUG   ]     OK 75,919 chars : https://pokemongo.com/pl/news
+2026-12-07 02:19:11 [INFO    ]     找到 30 篇文章
+2026-12-07 02:19:11 [INFO    ]   🇷🇺 俄羅斯       →  https://pokemongo.com/ru/news
+2026-12-07 02:19:13 [DEBUG   ]     OK 75,522 chars : https://pokemongo.com/ru/news
+2026-12-07 02:19:15 [INFO    ]     找到 30 篇文章
+2026-12-07 02:19:15 [INFO    ]   🇹🇷 土耳其       →  https://pokemongo.com/tr/news
+2026-12-07 02:19:15 [DEBUG   ]     OK 75,517 chars : https://pokemongo.com/tr/news
+2026-12-07 02:19:17 [INFO    ]     找到 30 篇文章
+2026-12-07 02:19:17 [INFO    ] 
+  不重複 slug 總計：83
+2026-12-07 02:19:17 [INFO    ] 
+【Phase 2】篩選地區限定 slug（出現 < 4 個地區）
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] winter-holiday-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] live-events-ticketing-improvements-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] clone-special-raid-day-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] gigantamax-inteleon-max-battle-day-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] pokemon-champions-celebration-event-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] tropical-paradise-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] choose-your-path-daydream-destinations-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] go-pass-december-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] monthly-content-update-dec2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] go-battle-league-daydream-destinations  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] community-day-december-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] duolingo-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] pokemon-crocs-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] 202611mcdhk
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] save-the-date-s25  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] black-friday-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [14地區] gowildarea-2026-timed-research  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] 2026hk-fw
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] clefable-super-mega-raid-day-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [ 6地區] community-meetups-go-wild-area-2026-details-asia-pacific  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] forever-stamp-rally-go-wild-area-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] get-ready-for-gowildarea-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [15地區] pgo-explorer-gadget-2026-update  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [14地區] twilight-wishes-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [14地區] dynamax-trails-eternamax-eternatus-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] gowildtw-2026skm
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [13地區] go-wild-area-stamp-rally-details-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [13地區] communityday-november-2026-pawniard  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [13地區] go-pass-november-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [12地區] into-the-wild-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 2地區] 2026_ana_blue
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] apple_store_japan
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 2地區] gowildarea-global-2026-osaka-gameplay-update
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [11地區] chandelure-super-mega-raid-day-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [ 5地區] paid-gifts-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] ko-gowa-global-on-site-event-2026
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] pokemon-center-bangkok-opens-2026
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [ 8地區] pgo-gameplay-update-oct-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 2地區] pikachus-indonesia-journey-2026
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [ 5地區] halloween-part-2-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 3地區] pokemon-go-summer-splash-2026
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] pokemon-go-at-ccxp2026
+2026-12-07 02:19:17 [DEBUG   ]   ✗ [ 7地區] latin-america-international-championships-2026  ← 全球性，略過
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 2地區] pokemon-go-at-laic2027
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] gowa-global-2026-brazil
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] gowa-global-immersive-exp
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 2地區] gowildarea-mexicocity-friday-update
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 2地區] gowa_cdmx_additional_info
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] gowa-global-latam-2026
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] chingling-hatch-day-2026
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] gowa-global-europe-2026
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 2地區] halloween-part-1-2026
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] dynamax-uxie-mesprit-azelf-max-battle-day-2026
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] welcome-to-tales-of-transformation
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] gofestmaxfinale
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] go-fest-2025-events-announcement
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] go-fest-2024-ultra-unlock-challenges
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] go-fest-2024-community-meetups
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] notable-trainer-meet-greet-go-fest-2024
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] go-fest-2024-stadium-sights
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] partyplay
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] gofest2022-finale-event
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] gofest-2022-berlin-recap
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] flying-pikachu-2022
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] go-battle-league-next-season-update
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] pokeball-prep-go-tour-prep-event
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] apex-reveal
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] cd-savethedate-mar-may
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] valentines-day-event-2022
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] lunar-new-year-event-2022
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] hisuiregion
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] pokemongotour-live-details
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] legends-arceus-outfit
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] february-2022-content-update
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] communityday-feb22-hoppip
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] season-of-heritage-power-plant-event
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] pokemongotour-johto-research
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] season-of-heritage-mountains-of-power-event
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] community-day-classic-bulbasaur-jan22
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] devdiary-dec2021-seasonofheritage
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] new-year-2022
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] jan-2022-events
+2026-12-07 02:19:17 [DEBUG   ]   ✓ [ 1地區] communityday-jan22
+2026-12-07 02:19:17 [INFO    ]   地區限定：51 篇  |  全球性：32 篇
+2026-12-07 02:19:17 [INFO    ] 
+【Phase 3】抓取地區限定文章，解析日期
+2026-12-07 02:19:17 [INFO    ] 
+  🇹🇼 台灣  /  202611mcdhk
+2026-12-07 02:19:18 [DEBUG   ]     OK 37,038 chars : https://pokemongo.com/zh_hant/news/202611mcdhk
+2026-12-07 02:19:20 [DEBUG   ]     📅 [regex] 2026-11-12 → 2026-12-14  (共 5 個日期)
+2026-12-07 02:19:20 [INFO    ]     標題  : 迎接慶典！《Pokémon GO》與香港麥當勞的限時聯乘活動即將登場！
+2026-12-07 02:19:20 [INFO    ]     日期  : 2026-11-12 → 2026-12-14  |  狀態：active
+2026-12-07 02:19:20 [INFO    ] 
+  🇹🇼 台灣  /  2026hk-fw
+2026-12-07 02:19:20 [DEBUG   ]     OK 38,001 chars : https://pokemongo.com/zh_hant/news/2026hk-fw
+2026-12-07 02:19:22 [DEBUG   ]     📅 [regex] 2026-11-09 → 2027-01-03  (共 4 個日期)
+2026-12-07 02:19:22 [INFO    ]     標題  : 《Pokémon GO》將在香港又一城FESTIVAL WALK與訓練家一起展開各式各樣的遊戲內冒險！
+2026-12-07 02:19:22 [INFO    ]     日期  : 2026-11-09 → 2027-01-03  |  狀態：active
+2026-12-07 02:19:22 [INFO    ] 
+  🇹🇼 台灣  /  gowildtw-2026skm
+2026-12-07 02:19:22 [DEBUG   ]     OK 37,600 chars : https://pokemongo.com/zh_hant/news/gowildtw-2026skm
+2026-12-07 02:19:24 [DEBUG   ]     📅 [regex] 2026-11-14 → None  (共 1 個日期)
+2026-12-07 02:19:24 [INFO    ]     標題  : 新光三越將和訓練家一起展開「Pokémon GO曠野地帶：全球」的遊戲內冒險！
+2026-12-07 02:19:24 [INFO    ]     日期  : 2026-11-14 → None  |  狀態：active
+2026-12-07 02:19:24 [INFO    ] 
+  🇺🇸 英文  /  2026_ana_blue
+2026-12-07 02:19:25 [DEBUG   ]     OK 39,616 chars : https://pokemongo.com/en/news/2026_ana_blue
+2026-12-07 02:19:27 [DEBUG   ]     📅 [regex] 2026-12-11 → 2027-08-31  (共 2 個日期)
+2026-12-07 02:19:27 [INFO    ]     標題  : 「ポケモンジェット 青」就航記念！ANAと『Pokémon GO』のパートナーシップで、新たな冒険へ飛び立とう！
+2026-12-07 02:19:27 [INFO    ]     日期  : 2026-12-11 → 2027-08-31  |  狀態：upcoming
+2026-12-07 02:19:27 [INFO    ] 
+  🇯🇵 日本  /  2026_ana_blue
+2026-12-07 02:19:27 [DEBUG   ]     OK 37,998 chars : https://pokemongo.com/ja/news/2026_ana_blue
+2026-12-07 02:19:29 [DEBUG   ]     📅 [regex] 2026-12-11 → 2027-08-31  (共 2 個日期)
+2026-12-07 02:19:29 [INFO    ]     標題  : 「ポケモンジェット 青」就航記念！ANAと『Pokémon GO』のパートナーシップで、新たな冒険へ飛び立とう！
+2026-12-07 02:19:29 [INFO    ]     日期  : 2026-12-11 → 2027-08-31  |  狀態：upcoming
+2026-12-07 02:19:29 [INFO    ] 
+  🇯🇵 日本  /  apple_store_japan
+2026-12-07 02:19:29 [DEBUG   ]     OK 36,101 chars : https://pokemongo.com/ja/news/apple_store_japan
+2026-12-07 02:19:31 [DEBUG   ]     📅 [regex] 2026-11-16 → 2026-11-30  (共 2 個日期)
+2026-12-07 02:19:31 [INFO    ]     標題  : 日本のApple Storeに新たなポケストップが登場します
+2026-12-07 02:19:31 [INFO    ]     日期  : 2026-11-16 → 2026-11-30  |  狀態：ended
+2026-12-07 02:19:31 [INFO    ]     ⏭  已結束，跳過
+2026-12-07 02:19:31 [INFO    ] 
+  🇺🇸 英文  /  gowildarea-global-2026-osaka-gameplay-update
+2026-12-07 02:19:31 [DEBUG   ]     OK 37,603 chars : https://pokemongo.com/en/news/gowildarea-global-2026-osaka-gameplay-update
+2026-12-07 02:19:33 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:19:33 [INFO    ]     標題  : 「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて
+2026-12-07 02:19:33 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:19:33 [INFO    ] 
+  🇯🇵 日本  /  gowildarea-global-2026-osaka-gameplay-update
+2026-12-07 02:19:34 [DEBUG   ]     OK 36,632 chars : https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update
+2026-12-07 02:19:36 [DEBUG   ]     📅 [dateparser] 2026-12-07 → None  (共 1 個日期)
+2026-12-07 02:19:36 [INFO    ]     標題  : 「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて
+2026-12-07 02:19:36 [INFO    ]     日期  : 2026-12-07 → None  |  狀態：active
+2026-12-07 02:19:36 [INFO    ] 
+  🇰🇷 韓國  /  ko-gowa-global-on-site-event-2026
+2026-12-07 02:19:36 [DEBUG   ]     OK 36,674 chars : https://pokemongo.com/ko/news/ko-gowa-global-on-site-event-2026
+2026-12-07 02:19:38 [DEBUG   ]     📅 [regex] 2026-11-14 → None  (共 1 個日期)
+2026-12-07 02:19:38 [DEBUG   ]     OK 38,296 chars : https://pokemongo.com/en/news/ko-gowa-global-on-site-event-2026
+2026-12-07 02:19:40 [INFO    ]     標題  : 올가을 수원에서 만나요! “Pokémon GO 와일드 에리어: 글로벌” 기념 한국 현장 이벤트
+2026-12-07 02:19:40 [INFO    ]     日期  : 2026-11-14 → None  |  狀態：active
+2026-12-07 02:19:40 [INFO    ] 
+  🇹🇭 泰國  /  pokemon-center-bangkok-opens-2026
+2026-12-07 02:19:40 [DEBUG   ]     OK 37,662 chars : https://pokemongo.com/th/news/pokemon-center-bangkok-opens-2026
+2026-12-07 02:19:42 [DEBUG   ]     📅 [dateparser] 2026-12-10 → 2026-12-30  (共 2 個日期)
+2026-12-07 02:19:42 [DEBUG   ]     OK 37,751 chars : https://pokemongo.com/en/news/pokemon-center-bangkok-opens-2026
+2026-12-07 02:19:44 [INFO    ]     標題  : เปิดตัว Pokémon Center BANGKOK!
+2026-12-07 02:19:44 [INFO    ]     日期  : 2026-12-10 → 2026-12-30  |  狀態：upcoming
+2026-12-07 02:19:44 [INFO    ] 
+  🇺🇸 英文  /  pikachus-indonesia-journey-2026
+2026-12-07 02:19:45 [DEBUG   ]     OK 44,317 chars : https://pokemongo.com/en/news/pikachus-indonesia-journey-2026
+2026-12-07 02:19:47 [DEBUG   ]     📅 [regex] 2026-12-10 → 2027-01-03  (共 3 個日期)
+2026-12-07 02:19:47 [INFO    ]     標題  : Rayakan perjalanan Pikachu di Indonesia bersama Pikachu berk
+2026-12-07 02:19:47 [INFO    ]     日期  : 2026-12-10 → 2027-01-03  |  狀態：upcoming
+2026-12-07 02:19:47 [INFO    ] 
+  🇮🇩 印尼  /  pikachus-indonesia-journey-2026
+2026-12-07 02:19:47 [DEBUG   ]     OK 44,579 chars : https://pokemongo.com/id/news/pikachus-indonesia-journey-2026
+2026-12-07 02:19:49 [DEBUG   ]     📅 [regex] 2026-12-10 → 2026-12-20  (共 2 個日期)
+2026-12-07 02:19:49 [DEBUG   ]     OK 44,317 chars : https://pokemongo.com/en/news/pikachus-indonesia-journey-2026
+2026-12-07 02:19:51 [INFO    ]     標題  : Rayakan perjalanan Pikachu di Indonesia bersama Pikachu berk
+2026-12-07 02:19:51 [INFO    ]     日期  : 2026-12-10 → 2026-12-20  |  狀態：upcoming
+2026-12-07 02:19:51 [INFO    ] 
+  🇺🇸 英文  /  pokemon-go-summer-splash-2026
+2026-12-07 02:19:51 [DEBUG   ]     OK 40,638 chars : https://pokemongo.com/en/news/pokemon-go-summer-splash-2026
+2026-12-07 02:19:53 [DEBUG   ]     📅 [regex] 2026-12-07 → 2027-01-31  (共 5 個日期)
+2026-12-07 02:19:53 [INFO    ]     標題  : Aproveitem o verão deste lado do mundo com Pokémon tipo Água
+2026-12-07 02:19:53 [INFO    ]     日期  : 2026-12-07 → 2027-01-31  |  狀態：active
+2026-12-07 02:19:53 [INFO    ] 
+  🌎 拉丁美洲  /  pokemon-go-summer-splash-2026
+2026-12-07 02:19:53 [DEBUG   ]     OK 41,298 chars : https://pokemongo.com/es_mx/news/pokemon-go-summer-splash-2026
+2026-12-07 02:19:55 [DEBUG   ]     📅 [regex] 2026-12-07 → 2027-01-31  (共 5 個日期)
+2026-12-07 02:19:55 [DEBUG   ]     OK 40,638 chars : https://pokemongo.com/en/news/pokemon-go-summer-splash-2026
+2026-12-07 02:19:57 [INFO    ]     標題  : Aproveitem o verão deste lado do mundo com Pokémon tipo Água
+2026-12-07 02:19:57 [INFO    ]     日期  : 2026-12-07 → 2027-01-31  |  狀態：active
+2026-12-07 02:19:57 [INFO    ] 
+  🇧🇷 巴西  /  pokemon-go-summer-splash-2026
+2026-12-07 02:19:58 [DEBUG   ]     OK 41,112 chars : https://pokemongo.com/pt_br/news/pokemon-go-summer-splash-2026
+2026-12-07 02:20:00 [DEBUG   ]     📅 [regex] 2026-12-07 → 2027-01-31  (共 5 個日期)
+2026-12-07 02:20:00 [DEBUG   ]     OK 40,638 chars : https://pokemongo.com/en/news/pokemon-go-summer-splash-2026
+2026-12-07 02:20:02 [INFO    ]     標題  : Aproveitem o verão deste lado do mundo com Pokémon tipo Água
+2026-12-07 02:20:02 [INFO    ]     日期  : 2026-12-07 → 2027-01-31  |  狀態：active
+2026-12-07 02:20:02 [INFO    ] 
+  🇧🇷 巴西  /  pokemon-go-at-ccxp2026
+2026-12-07 02:20:02 [DEBUG   ]     OK 37,265 chars : https://pokemongo.com/pt_br/news/pokemon-go-at-ccxp2026
+2026-12-07 02:20:04 [DEBUG   ]     📅 [regex] 2026-12-06 → None  (共 1 個日期)
+2026-12-07 02:20:04 [DEBUG   ]     OK 37,949 chars : https://pokemongo.com/en/news/pokemon-go-at-ccxp2026
+2026-12-07 02:20:06 [INFO    ]     標題  : Celebrem os 10 anos do Pokémon GO em nosso estande na CCXP 2
+2026-12-07 02:20:06 [INFO    ]     日期  : 2026-12-06 → None  |  狀態：active
+2026-12-07 02:20:06 [INFO    ] 
+  🌎 拉丁美洲  /  pokemon-go-at-laic2027
+2026-12-07 02:20:07 [DEBUG   ]     OK 39,084 chars : https://pokemongo.com/es_mx/news/pokemon-go-at-laic2027
+2026-12-07 02:20:09 [DEBUG   ]     📅 [regex] 2026-11-22 → None  (共 1 個日期)
+2026-12-07 02:20:09 [DEBUG   ]     OK 38,942 chars : https://pokemongo.com/en/news/pokemon-go-at-laic2027
+2026-12-07 02:20:11 [INFO    ]     標題  : Assistam às partidas de Pokémon GO no LAIC 2027, em portuguê
+2026-12-07 02:20:11 [INFO    ]     日期  : 2026-11-22 → None  |  狀態：active
+2026-12-07 02:20:11 [INFO    ] 
+  🇧🇷 巴西  /  pokemon-go-at-laic2027
+2026-12-07 02:20:11 [DEBUG   ]     OK 39,129 chars : https://pokemongo.com/pt_br/news/pokemon-go-at-laic2027
+2026-12-07 02:20:13 [DEBUG   ]     📅 [regex] 2026-11-22 → None  (共 1 個日期)
+2026-12-07 02:20:13 [DEBUG   ]     OK 38,942 chars : https://pokemongo.com/en/news/pokemon-go-at-laic2027
+2026-12-07 02:20:15 [INFO    ]     標題  : Assistam às partidas de Pokémon GO no LAIC 2027, em portuguê
+2026-12-07 02:20:15 [INFO    ]     日期  : 2026-11-22 → None  |  狀態：active
+2026-12-07 02:20:15 [INFO    ] 
+  🇧🇷 巴西  /  gowa-global-2026-brazil
+2026-12-07 02:20:17 [DEBUG   ]     OK 43,117 chars : https://pokemongo.com/pt_br/news/gowa-global-2026-brazil
+2026-12-07 02:20:19 [DEBUG   ]     📅 [regex] 2026-11-15 → None  (共 1 個日期)
+2026-12-07 02:20:19 [DEBUG   ]     OK 43,807 chars : https://pokemongo.com/en/news/gowa-global-2026-brazil
+2026-12-07 02:20:21 [INFO    ]     標題  : Comemorem com Treinadores notáveis no Brasil durante a Área 
+2026-12-07 02:20:21 [INFO    ]     日期  : 2026-11-15 → None  |  狀態：active
+2026-12-07 02:20:21 [INFO    ] 
+  🌎 拉丁美洲  /  gowa-global-immersive-exp
+2026-12-07 02:20:21 [DEBUG   ]     OK 38,549 chars : https://pokemongo.com/es_mx/news/gowa-global-immersive-exp
+2026-12-07 02:20:23 [DEBUG   ]     📅 [regex] 2026-11-15 → None  (共 1 個日期)
+2026-12-07 02:20:23 [DEBUG   ]     OK 39,287 chars : https://pokemongo.com/en/news/gowa-global-immersive-exp
+2026-12-07 02:20:25 [INFO    ]     標題  : Vive una experiencia inmersiva durante Pokémon GO Área Silve
+2026-12-07 02:20:25 [INFO    ]     日期  : 2026-11-15 → None  |  狀態：active
+2026-12-07 02:20:25 [INFO    ] 
+  🇺🇸 英文  /  gowildarea-mexicocity-friday-update
+2026-12-07 02:20:25 [DEBUG   ]     OK 37,989 chars : https://pokemongo.com/en/news/gowildarea-mexicocity-friday-update
+2026-12-07 02:20:27 [DEBUG   ]     📅 [regex] 2026-11-06 → None  (共 1 個日期)
+2026-12-07 02:20:27 [INFO    ]     標題  : Actualización sobre las actividades del viernes en Área Silv
+2026-12-07 02:20:27 [INFO    ]     日期  : 2026-11-06 → None  |  狀態：active
+2026-12-07 02:20:27 [INFO    ] 
+  🌎 拉丁美洲  /  gowildarea-mexicocity-friday-update
+2026-12-07 02:20:28 [DEBUG   ]     OK 38,707 chars : https://pokemongo.com/es_mx/news/gowildarea-mexicocity-friday-update
+2026-12-07 02:20:30 [DEBUG   ]     📅 [regex] 2026-11-06 → None  (共 1 個日期)
+2026-12-07 02:20:30 [DEBUG   ]     OK 37,989 chars : https://pokemongo.com/en/news/gowildarea-mexicocity-friday-update
+2026-12-07 02:20:32 [INFO    ]     標題  : Actualización sobre las actividades del viernes en Área Silv
+2026-12-07 02:20:32 [INFO    ]     日期  : 2026-11-06 → None  |  狀態：active
+2026-12-07 02:20:32 [INFO    ] 
+  🇺🇸 英文  /  gowa_cdmx_additional_info
+2026-12-07 02:20:32 [DEBUG   ]     OK 49,836 chars : https://pokemongo.com/en/news/gowa_cdmx_additional_info
+2026-12-07 02:20:34 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:20:34 [INFO    ]     標題  : Descubran más de la ciudad durante el Área Silvestre de Poké
+2026-12-07 02:20:34 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:20:34 [INFO    ] 
+  🌎 拉丁美洲  /  gowa_cdmx_additional_info
+2026-12-07 02:20:35 [DEBUG   ]     OK 51,884 chars : https://pokemongo.com/es_mx/news/gowa_cdmx_additional_info
+2026-12-07 02:20:37 [DEBUG   ]     📅 [regex] 2026-11-08 → 2026-11-23  (共 3 個日期)
+2026-12-07 02:20:37 [DEBUG   ]     OK 49,836 chars : https://pokemongo.com/en/news/gowa_cdmx_additional_info
+2026-12-07 02:20:39 [INFO    ]     標題  : Descubran más de la ciudad durante el Área Silvestre de Poké
+2026-12-07 02:20:39 [INFO    ]     日期  : 2026-11-08 → 2026-11-23  |  狀態：ended
+2026-12-07 02:20:39 [INFO    ]     ⏭  已結束，跳過
+2026-12-07 02:20:39 [INFO    ] 
+  🌎 拉丁美洲  /  gowa-global-latam-2026
+2026-12-07 02:20:39 [DEBUG   ]     OK 55,199 chars : https://pokemongo.com/es_mx/news/gowa-global-latam-2026
+2026-12-07 02:20:41 [DEBUG   ]     📅 [regex] 2026-11-15 → None  (共 1 個日期)
+2026-12-07 02:20:41 [DEBUG   ]     OK 55,919 chars : https://pokemongo.com/en/news/gowa-global-latam-2026
+2026-12-07 02:20:43 [INFO    ]     標題  : ¡Únanse a las Comunidades de Santiago y Bogotá en las reunio
+2026-12-07 02:20:43 [INFO    ]     日期  : 2026-11-15 → None  |  狀態：active
+2026-12-07 02:20:43 [INFO    ] 
+  🇺🇸 英文  /  chingling-hatch-day-2026
+2026-12-07 02:20:45 [DEBUG   ]     OK 39,015 chars : https://pokemongo.com/en/news/chingling-hatch-day-2026
+2026-12-07 02:20:47 [DEBUG   ]     📅 [regex] 2026-12-26 → None  (共 1 個日期)
+2026-12-07 02:20:47 [INFO    ]     標題  : A ringing good time awaits on Chingling Hatch Day!
+2026-12-07 02:20:47 [INFO    ]     日期  : 2026-12-26 → None  |  狀態：upcoming
+2026-12-07 02:20:47 [INFO    ] 
+  🇩🇪 德國  /  gowa-global-europe-2026
+2026-12-07 02:20:47 [DEBUG   ]     OK 43,022 chars : https://pokemongo.com/de/news/gowa-global-europe-2026
+2026-12-07 02:20:49 [DEBUG   ]     📅 [dateparser] 2026-11-14 → 2026-11-15  (共 2 個日期)
+2026-12-07 02:20:49 [DEBUG   ]     OK 42,577 chars : https://pokemongo.com/en/news/gowa-global-europe-2026
+2026-12-07 02:20:51 [INFO    ]     標題  : Finde deine Community in Europa während der Pokémon GO-Natur
+2026-12-07 02:20:51 [INFO    ]     日期  : 2026-11-14 → 2026-11-15  |  狀態：ended
+2026-12-07 02:20:51 [INFO    ]     ⏭  已結束，跳過
+2026-12-07 02:20:51 [INFO    ] 
+  🇵🇱 波蘭  /  halloween-part-1-2026
+2026-12-07 02:20:51 [DEBUG   ]     OK 52,936 chars : https://pokemongo.com/pl/news/halloween-part-1-2026
+2026-12-07 02:20:53 [DEBUG   ]     📅 [dateparser] 2026-10-27 → 2026-11-07  (共 4 個日期)
+2026-12-07 02:20:54 [DEBUG   ]     OK 51,912 chars : https://pokemongo.com/en/news/halloween-part-1-2026
+2026-12-07 02:20:56 [INFO    ]     標題  : Zabawa w „Cukierek albo psikus” z przebranymi Pikachu, Zubat
+2026-12-07 02:20:56 [INFO    ]     日期  : 2026-10-27 → 2026-11-07  |  狀態：ended
+2026-12-07 02:20:56 [INFO    ]     ⏭  已結束，跳過
+2026-12-07 02:20:56 [INFO    ] 
+  🇹🇷 土耳其  /  halloween-part-1-2026
+2026-12-07 02:20:56 [DEBUG   ]     OK 52,531 chars : https://pokemongo.com/tr/news/halloween-part-1-2026
+2026-12-07 02:20:58 [DEBUG   ]     📅 [regex] 2026-10-27 → 2026-11-07  (共 4 個日期)
+2026-12-07 02:20:58 [DEBUG   ]     OK 51,912 chars : https://pokemongo.com/en/news/halloween-part-1-2026
+2026-12-07 02:21:00 [INFO    ]     標題  : Zabawa w „Cukierek albo psikus” z przebranymi Pikachu, Zubat
+2026-12-07 02:21:00 [INFO    ]     日期  : 2026-10-27 → 2026-11-07  |  狀態：ended
+2026-12-07 02:21:00 [INFO    ]     ⏭  已結束，跳過
+2026-12-07 02:21:00 [INFO    ] 
+  🇵🇱 波蘭  /  dynamax-uxie-mesprit-azelf-max-battle-day-2026
+2026-12-07 02:21:01 [DEBUG   ]     OK 48,395 chars : https://pokemongo.com/pl/news/dynamax-uxie-mesprit-azelf-max-battle-day-2026
+2026-12-07 02:21:03 [DEBUG   ]     📅 [dateparser] 2026-10-02 → 2026-10-24  (共 2 個日期)
+2026-12-07 02:21:03 [DEBUG   ]     OK 47,849 chars : https://pokemongo.com/en/news/dynamax-uxie-mesprit-azelf-max-battle-day-2026
+2026-12-07 02:21:05 [INFO    ]     標題  : Uxie, Mesprit i Azelf debiutują w formie Dynamax, wyłaniając
+2026-12-07 02:21:05 [INFO    ]     日期  : 2026-10-02 → 2026-10-24  |  狀態：ended
+2026-12-07 02:21:05 [INFO    ]     ⏭  已結束，跳過
+2026-12-07 02:21:05 [INFO    ] 
+  🇷🇺 俄羅斯  /  welcome-to-tales-of-transformation
+2026-12-07 02:21:05 [DEBUG   ]     OK 156,636 chars : https://pokemongo.com/ru/news/welcome-to-tales-of-transformation
+2026-12-07 02:21:07 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:21:08 [DEBUG   ]     OK 156,636 chars : https://pokemongo.com/en/news/welcome-to-tales-of-transformation
+2026-12-07 02:21:10 [INFO    ]     標題  : Welcome to Pokémon GO: Tales of Transformation
+2026-12-07 02:21:10 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:21:10 [INFO    ] 
+  🇷🇺 俄羅斯  /  gofestmaxfinale
+2026-12-07 02:21:11 [DEBUG   ]     OK 251,064 chars : https://pokemongo.com/ru/news/gofestmaxfinale
+2026-12-07 02:21:13 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:21:14 [DEBUG   ]     OK 251,064 chars : https://pokemongo.com/en/news/gofestmaxfinale
+2026-12-07 02:21:16 [DEBUG   ]     🔤 英文標題：Pokémon GO Fest 2025
+2026-12-07 02:21:16 [INFO    ]     標題  : Pokémon GO Fest 2025
+2026-12-07 02:21:16 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:21:16 [INFO    ] 
+  🇷🇺 俄羅斯  /  go-fest-2025-events-announcement
+2026-12-07 02:21:16 [DEBUG   ]     OK 64,675 chars : https://pokemongo.com/ru/news/go-fest-2025-events-announcement
+2026-12-07 02:21:18 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:21:18 [DEBUG   ]     OK 64,600 chars : https://pokemongo.com/en/news/go-fest-2025-events-announcement
+2026-12-07 02:21:20 [INFO    ]     標題  : Valiant Trainers are cordially invited to partake in grand g
+2026-12-07 02:21:20 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:21:20 [INFO    ] 
+  🇷🇺 俄羅斯  /  go-fest-2024-ultra-unlock-challenges
+2026-12-07 02:21:21 [DEBUG   ]     OK 59,339 chars : https://pokemongo.com/ru/news/go-fest-2024-ultra-unlock-challenges
+2026-12-07 02:21:23 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:21:23 [DEBUG   ]     OK 59,172 chars : https://pokemongo.com/en/news/go-fest-2024-ultra-unlock-challenges
+2026-12-07 02:21:25 [INFO    ]     標題  : Pokémon GO Fest 2024 details revealed: Ultra Unlock, habitat
+2026-12-07 02:21:25 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:21:25 [INFO    ] 
+  🇷🇺 俄羅斯  /  go-fest-2024-community-meetups
+2026-12-07 02:21:25 [DEBUG   ]     OK 48,908 chars : https://pokemongo.com/ru/news/go-fest-2024-community-meetups
+2026-12-07 02:21:27 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:21:27 [DEBUG   ]     OK 48,843 chars : https://pokemongo.com/en/news/go-fest-2024-community-meetups
+2026-12-07 02:21:29 [INFO    ]     標題  : Join Pokémon GO Community Meetups for Pokémon GO Fest 2024: 
+2026-12-07 02:21:29 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:21:29 [INFO    ] 
+  🇷🇺 俄羅斯  /  notable-trainer-meet-greet-go-fest-2024
+2026-12-07 02:21:30 [DEBUG   ]     OK 46,703 chars : https://pokemongo.com/ru/news/notable-trainer-meet-greet-go-fest-2024
+2026-12-07 02:21:32 [DEBUG   ]     📅 [dateparser] 2026-12-10 → None  (共 1 個日期)
+2026-12-07 02:21:32 [DEBUG   ]     OK 46,637 chars : https://pokemongo.com/en/news/notable-trainer-meet-greet-go-fest-2024
+2026-12-07 02:21:34 [INFO    ]     標題  : Meet notable Trainers during Pokémon GO Fest 2024 in Madrid 
+2026-12-07 02:21:34 [INFO    ]     日期  : 2026-12-10 → None  |  狀態：upcoming
+2026-12-07 02:21:34 [INFO    ] 
+  🇷🇺 俄羅斯  /  go-fest-2024-stadium-sights
+2026-12-07 02:21:34 [DEBUG   ]     OK 65,809 chars : https://pokemongo.com/ru/news/go-fest-2024-stadium-sights
+2026-12-07 02:21:36 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:21:36 [DEBUG   ]     OK 65,679 chars : https://pokemongo.com/en/news/go-fest-2024-stadium-sights
+2026-12-07 02:21:38 [INFO    ]     標題  : Get out of the stands and explore during the Stadium Sights 
+2026-12-07 02:21:38 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:21:38 [INFO    ] 
+  🇷🇺 俄羅斯  /  partyplay
+2026-12-07 02:21:39 [DEBUG   ]     OK 80,810 chars : https://pokemongo.com/ru/news/partyplay
+2026-12-07 02:21:41 [DEBUG   ]     📅 [dateparser] 2026-12-07 → None  (共 1 個日期)
+2026-12-07 02:21:41 [DEBUG   ]     OK 80,726 chars : https://pokemongo.com/en/news/partyplay
+2026-12-07 02:21:43 [INFO    ]     標題  : Party Everywhere You GO with Party Play!
+2026-12-07 02:21:43 [INFO    ]     日期  : 2026-12-07 → None  |  狀態：active
+2026-12-07 02:21:43 [INFO    ] 
+  🇷🇺 俄羅斯  /  gofest2022-finale-event
+2026-12-07 02:21:44 [DEBUG   ]     OK 147,068 chars : https://pokemongo.com/ru/news/gofest2022-finale-event
+2026-12-07 02:21:47 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:21:47 [DEBUG   ]     OK 147,014 chars : https://pokemongo.com/en/news/gofest2022-finale-event
+2026-12-07 02:21:49 [INFO    ]     標題  : Pokémon GO Fest 2022: Finale event details revealed—Ultra Be
+2026-12-07 02:21:49 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:21:49 [INFO    ] 
+  🇷🇺 俄羅斯  /  gofest-2022-berlin-recap
+2026-12-07 02:21:49 [DEBUG   ]     OK 45,896 chars : https://pokemongo.com/ru/news/gofest-2022-berlin-recap
+2026-12-07 02:21:51 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:21:52 [DEBUG   ]     OK 45,745 chars : https://pokemongo.com/en/news/gofest-2022-berlin-recap
+2026-12-07 02:21:54 [INFO    ]     標題  : Спасибо, что посетили Pokémon GO Fest: Берлин!
+2026-12-07 02:21:54 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:21:54 [INFO    ] 
+  🇷🇺 俄羅斯  /  flying-pikachu-2022
+2026-12-07 02:21:54 [DEBUG   ]     OK 46,626 chars : https://pokemongo.com/ru/news/flying-pikachu-2022
+2026-12-07 02:21:56 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:21:56 [DEBUG   ]     OK 46,234 chars : https://pokemongo.com/en/news/flying-pikachu-2022
+2026-12-07 02:21:58 [INFO    ]     標題  : Международное событие в рамках сотрудничества «Воздушные при
+2026-12-07 02:21:58 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:21:58 [INFO    ] 
+  🇷🇺 俄羅斯  /  go-battle-league-next-season-update
+2026-12-07 02:21:58 [DEBUG   ]     OK 41,747 chars : https://pokemongo.com/ru/news/go-battle-league-next-season-update
+2026-12-07 02:22:00 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:22:00 [DEBUG   ]     OK 41,751 chars : https://pokemongo.com/en/news/go-battle-league-next-season-update
+2026-12-07 02:22:02 [INFO    ]     標題  : Боевая Лига GO: о следующем сезоне
+2026-12-07 02:22:02 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:22:02 [INFO    ] 
+  🇷🇺 俄羅斯  /  pokeball-prep-go-tour-prep-event
+2026-12-07 02:22:03 [DEBUG   ]     OK 57,481 chars : https://pokemongo.com/ru/news/pokeball-prep-go-tour-prep-event
+2026-12-07 02:22:05 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:22:05 [DEBUG   ]     OK 57,328 chars : https://pokemongo.com/en/news/pokeball-prep-go-tour-prep-event
+2026-12-07 02:22:07 [INFO    ]     標題  : Запасайтесь предметами во время Подготовки к Туру GO: Покебо
+2026-12-07 02:22:07 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:22:07 [INFO    ] 
+  🇷🇺 俄羅斯  /  apex-reveal
+2026-12-07 02:22:07 [DEBUG   ]     OK 109,637 chars : https://pokemongo.com/ru/news/apex-reveal
+2026-12-07 02:22:09 [DEBUG   ]     📅 [dateparser] 2027-02-07 → None  (共 1 個日期)
+2026-12-07 02:22:09 [DEBUG   ]     OK 109,771 chars : https://pokemongo.com/en/news/apex-reveal
+2026-12-07 02:22:11 [INFO    ]     標題  : Раскрыты высший теневой Лугиа и высший теневой Хо-Ох!
+2026-12-07 02:22:11 [INFO    ]     日期  : 2027-02-07 → None  |  狀態：upcoming
+2026-12-07 02:22:11 [INFO    ] 
+  🇷🇺 俄羅斯  /  cd-savethedate-mar-may
+2026-12-07 02:22:13 [DEBUG   ]     OK 39,966 chars : https://pokemongo.com/ru/news/cd-savethedate-mar-may
+2026-12-07 02:22:15 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:22:15 [DEBUG   ]     OK 39,821 chars : https://pokemongo.com/en/news/cd-savethedate-mar-may
+2026-12-07 02:22:17 [INFO    ]     標題  : Запишите даты: Дни сообщества следующего сезона!
+2026-12-07 02:22:17 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:22:17 [INFO    ] 
+  🇷🇺 俄羅斯  /  valentines-day-event-2022
+2026-12-07 02:22:17 [DEBUG   ]     OK 94,189 chars : https://pokemongo.com/ru/news/valentines-day-event-2022
+2026-12-07 02:22:19 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:22:19 [DEBUG   ]     OK 94,289 chars : https://pokemongo.com/en/news/valentines-day-event-2022
+2026-12-07 02:22:21 [INFO    ]     標題  : День святого Валентина 2022 в Pokémon GO: появление Флабебе,
+2026-12-07 02:22:21 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:22:21 [INFO    ] 
+  🇷🇺 俄羅斯  /  lunar-new-year-event-2022
+2026-12-07 02:22:22 [DEBUG   ]     OK 90,004 chars : https://pokemongo.com/ru/news/lunar-new-year-event-2022
+2026-12-07 02:22:24 [DEBUG   ]     📅 [dateparser] 2026-12-07 → None  (共 1 個日期)
+2026-12-07 02:22:24 [DEBUG   ]     OK 89,619 chars : https://pokemongo.com/en/news/lunar-new-year-event-2022
+2026-12-07 02:22:26 [INFO    ]     標題  : Отпразднуйте Китайский Новый год 2022, приняв участие в праз
+2026-12-07 02:22:26 [INFO    ]     日期  : 2026-12-07 → None  |  狀態：active
+2026-12-07 02:22:26 [INFO    ] 
+  🇷🇺 俄羅斯  /  hisuiregion
+2026-12-07 02:22:26 [DEBUG   ]     OK 50,707 chars : https://pokemongo.com/ru/news/hisuiregion
+2026-12-07 02:22:28 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:22:29 [DEBUG   ]     OK 50,708 chars : https://pokemongo.com/en/news/hisuiregion
+2026-12-07 02:22:31 [INFO    ]     標題  : Волторб из игры Pokémon Legends: Arceus, обнаруженный в реги
+2026-12-07 02:22:31 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:22:31 [INFO    ] 
+  🇷🇺 俄羅斯  /  pokemongotour-live-details
+2026-12-07 02:22:31 [DEBUG   ]     OK 42,018 chars : https://pokemongo.com/ru/news/pokemongotour-live-details
+2026-12-07 02:22:33 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:22:33 [DEBUG   ]     OK 41,770 chars : https://pokemongo.com/en/news/pokemongotour-live-details
+2026-12-07 02:22:35 [INFO    ]     標題  : Живые мероприятия Тура Pokémon GO: насладитесь регионом Кант
+2026-12-07 02:22:35 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:22:35 [INFO    ] 
+  🇷🇺 俄羅斯  /  legends-arceus-outfit
+2026-12-07 02:22:35 [DEBUG   ]     OK 40,113 chars : https://pokemongo.com/ru/news/legends-arceus-outfit
+2026-12-07 02:22:37 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:22:38 [DEBUG   ]     OK 39,851 chars : https://pokemongo.com/en/news/legends-arceus-outfit
+2026-12-07 02:22:40 [INFO    ]     標題  : Новые предметы для аватара, вдохновленные <i>Pokémon Legends
+2026-12-07 02:22:40 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:22:40 [INFO    ] 
+  🇷🇺 俄羅斯  /  february-2022-content-update
+2026-12-07 02:22:40 [DEBUG   ]     OK 81,321 chars : https://pokemongo.com/ru/news/february-2022-content-update
+2026-12-07 02:22:42 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:22:42 [DEBUG   ]     OK 80,827 chars : https://pokemongo.com/en/news/february-2022-content-update
+2026-12-07 02:22:44 [INFO    ]     標題  : Что ждет нас в феврале: тур «Pokémon GO: Джото», прыгучий Де
+2026-12-07 02:22:44 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:22:44 [INFO    ] 
+  🇷🇺 俄羅斯  /  communityday-feb22-hoppip
+2026-12-07 02:22:44 [DEBUG   ]     OK 55,073 chars : https://pokemongo.com/ru/news/communityday-feb22-hoppip
+2026-12-07 02:22:46 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:22:46 [DEBUG   ]     OK 54,868 chars : https://pokemongo.com/en/news/communityday-feb22-hoppip
+2026-12-07 02:22:49 [INFO    ]     標題  : Февральский День сообщества 2022: прыгучая тусовка Хоппипа
+2026-12-07 02:22:49 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:22:49 [INFO    ] 
+  🇷🇺 俄羅斯  /  season-of-heritage-power-plant-event
+2026-12-07 02:22:49 [DEBUG   ]     OK 97,282 chars : https://pokemongo.com/ru/news/season-of-heritage-power-plant-event
+2026-12-07 02:22:51 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:22:51 [DEBUG   ]     OK 97,306 chars : https://pokemongo.com/en/news/season-of-heritage-power-plant-event
+2026-12-07 02:22:53 [INFO    ]     標題  : Откройте последний замок двери во время зажигательного событ
+2026-12-07 02:22:53 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:22:53 [INFO    ] 
+  🇷🇺 俄羅斯  /  pokemongotour-johto-research
+2026-12-07 02:22:54 [DEBUG   ]     OK 44,770 chars : https://pokemongo.com/ru/news/pokemongotour-johto-research
+2026-12-07 02:22:56 [DEBUG   ]     📅 [dateparser] 2026-12-10 → None  (共 1 個日期)
+2026-12-07 02:22:56 [DEBUG   ]     OK 44,683 chars : https://pokemongo.com/en/news/pokemongotour-johto-research
+2026-12-07 02:22:58 [INFO    ]     標題  : Тур Pokémon GO: Джото — специальный квест и многое другое!
+2026-12-07 02:22:58 [INFO    ]     日期  : 2026-12-10 → None  |  狀態：upcoming
+2026-12-07 02:22:58 [INFO    ] 
+  🇷🇺 俄羅斯  /  season-of-heritage-mountains-of-power-event
+2026-12-07 02:22:58 [DEBUG   ]     OK 72,554 chars : https://pokemongo.com/ru/news/season-of-heritage-mountains-of-power-event
+2026-12-07 02:23:00 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:23:00 [DEBUG   ]     OK 72,444 chars : https://pokemongo.com/en/news/season-of-heritage-mountains-of-power-event
+2026-12-07 02:23:02 [INFO    ]     標題  : Готовьтесь сворачивать горы, участвуя в событии «Сила гор» в
+2026-12-07 02:23:02 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:23:02 [INFO    ] 
+  🇷🇺 俄羅斯  /  community-day-classic-bulbasaur-jan22
+2026-12-07 02:23:03 [DEBUG   ]     OK 52,024 chars : https://pokemongo.com/ru/news/community-day-classic-bulbasaur-jan22
+2026-12-07 02:23:05 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:23:05 [DEBUG   ]     OK 51,749 chars : https://pokemongo.com/en/news/community-day-classic-bulbasaur-jan22
+2026-12-07 02:23:07 [INFO    ]     標題  : Классический День сообщества: возвращение к Бульбазавру
+2026-12-07 02:23:07 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:23:07 [INFO    ] 
+  🇷🇺 俄羅斯  /  devdiary-dec2021-seasonofheritage
+2026-12-07 02:23:07 [DEBUG   ]     OK 55,353 chars : https://pokemongo.com/ru/news/devdiary-dec2021-seasonofheritage
+2026-12-07 02:23:09 [DEBUG   ]     📅 [dateparser] 2026-12-07 → None  (共 1 個日期)
+2026-12-07 02:23:09 [DEBUG   ]     OK 55,523 chars : https://pokemongo.com/en/news/devdiary-dec2021-seasonofheritage
+2026-12-07 02:23:11 [INFO    ]     標題  : Дневники разработчика: Сезон наследия
+2026-12-07 02:23:11 [INFO    ]     日期  : 2026-12-07 → None  |  狀態：active
+2026-12-07 02:23:11 [INFO    ] 
+  🇷🇺 俄羅斯  /  new-year-2022
+2026-12-07 02:23:12 [DEBUG   ]     OK 104,350 chars : https://pokemongo.com/ru/news/new-year-2022
+2026-12-07 02:23:14 [DEBUG   ]     📅 [dateparser] 2026-12-07 → None  (共 1 個日期)
+2026-12-07 02:23:14 [DEBUG   ]     OK 103,895 chars : https://pokemongo.com/en/news/new-year-2022
+2026-12-07 02:23:16 [INFO    ]     標題  : Встречайте 2022 год с новогодним событием!
+2026-12-07 02:23:16 [INFO    ]     日期  : 2026-12-07 → None  |  狀態：active
+2026-12-07 02:23:16 [INFO    ] 
+  🇷🇺 俄羅斯  /  jan-2022-events
+2026-12-07 02:23:16 [DEBUG   ]     OK 71,011 chars : https://pokemongo.com/ru/news/jan-2022-events
+2026-12-07 02:23:18 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:23:19 [DEBUG   ]     OK 70,789 chars : https://pokemongo.com/en/news/jan-2022-events
+2026-12-07 02:23:21 [INFO    ]     標題  : Что ждет нас в январе: Новый год, Сила гор и многое другое!
+2026-12-07 02:23:21 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:23:21 [INFO    ] 
+  🇷🇺 俄羅斯  /  communityday-jan22
+2026-12-07 02:23:21 [DEBUG   ]     OK 52,601 chars : https://pokemongo.com/ru/news/communityday-jan22
+2026-12-07 02:23:23 [DEBUG   ]     ❌ 找不到日期
+2026-12-07 02:23:23 [DEBUG   ]     OK 52,476 chars : https://pokemongo.com/en/news/communityday-jan22
+2026-12-07 02:23:25 [INFO    ]     標題  : Январский День сообщества 2022: весомый визит Сфила
+2026-12-07 02:23:25 [INFO    ]     日期  : None → None  |  狀態：unknown
+2026-12-07 02:23:25 [INFO    ] 
+  最終有效地區限定活動：54 筆
+2026-12-07 02:23:25 [INFO    ] 
+【輸出結果】
+2026-12-07 02:23:25 [INFO    ]   JSON  → pokemon_go_events.json
+2026-12-07 02:23:25 [INFO    ]   MD    → pokemon_go_events.md
+2026-12-07 02:23:25 [INFO    ] ✅ 掃描完成
