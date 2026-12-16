@@ -1,7 +1,7 @@
 {
-  "scan_timestamp": "2026-12-15T15:22:27.146913",
-  "scan_date": "2026-12-15",
-  "total": 54,
+  "scan_timestamp": "2026-12-16T09:31:13.305054",
+  "scan_date": "2026-12-16",
+  "total": 52,
   "events": [
     {
       "region": "🇺🇸 英文",
@@ -45,19 +45,6 @@
       ]
     },
     {
-      "region": "🇹🇼 台灣",
-      "region_code": "zh_hant",
-      "event_name": "新光三越將和訓練家一起展開「Pokémon GO曠野地帶：全球」的遊戲內冒險！",
-      "start_date": "2026-11-14",
-      "end_date": null,
-      "status": "active",
-      "url": "https://pokemongo.com/zh_hant/news/gowildtw-2026skm",
-      "article_slug": "gowildtw-2026skm",
-      "found_in_regions": [
-        "zh_hant"
-      ]
-    },
-    {
       "region": "🇰🇷 韓國",
       "region_code": "ko",
       "event_name": "올가을 수원에서 만나요! “Pokémon GO 와일드 에리어: 글로벌” 기념 한국 현장 이벤트",
@@ -68,19 +55,6 @@
       "article_slug": "ko-gowa-global-on-site-event-2026",
       "found_in_regions": [
         "ko"
-      ]
-    },
-    {
-      "region": "🇧🇷 巴西",
-      "region_code": "pt_br",
-      "event_name": "Comemorem com Treinadores notáveis no Brasil durante a Área Selvagem do Pokémon GO 2026: Global!",
-      "start_date": "2026-11-15",
-      "end_date": null,
-      "status": "active",
-      "url": "https://pokemongo.com/pt_br/news/gowa-global-2026-brazil",
-      "article_slug": "gowa-global-2026-brazil",
-      "found_in_regions": [
-        "pt_br"
       ]
     },
     {
@@ -255,7 +229,7 @@
       "region": "🇯🇵 日本",
       "region_code": "ja",
       "event_name": "「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて",
-      "start_date": "2026-12-15",
+      "start_date": "2026-12-16",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update",
@@ -266,23 +240,10 @@
       ]
     },
     {
-      "region": "🇵🇱 波蘭",
-      "region_code": "pl",
-      "event_name": "Aktualizacje rozgrywki i usprawnień w Pokémon GO",
-      "start_date": "2026-12-15",
-      "end_date": null,
-      "status": "active",
-      "url": "https://pokemongo.com/pl/news/pgo-gameplay-update-oct-2026",
-      "article_slug": "pgo-gameplay-update-oct-2026",
-      "found_in_regions": [
-        "pl"
-      ]
-    },
-    {
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Party Everywhere You GO with Party Play!",
-      "start_date": "2026-12-15",
+      "start_date": "2026-12-16",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/partyplay",
@@ -295,7 +256,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Отпразднуйте Китайский Новый год 2022, приняв участие в праздничном событии Pokémon GO",
-      "start_date": "2026-12-15",
+      "start_date": "2026-12-16",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/lunar-new-year-event-2022",
@@ -308,7 +269,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Дневники разработчика: Сезон наследия",
-      "start_date": "2026-12-15",
+      "start_date": "2026-12-16",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/devdiary-dec2021-seasonofheritage",
@@ -321,7 +282,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Встречайте 2022 год с новогодним событием!",
-      "start_date": "2026-12-15",
+      "start_date": "2026-12-16",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/new-year-2022",
@@ -347,7 +308,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Meet notable Trainers during Pokémon GO Fest 2024 in Madrid and New York City",
-      "start_date": "2026-12-18",
+      "start_date": "2026-12-19",
       "end_date": null,
       "status": "upcoming",
       "url": "https://pokemongo.com/ru/news/notable-trainer-meet-greet-go-fest-2024",
@@ -360,7 +321,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Тур Pokémon GO: Джото — специальный квест и многое другое!",
-      "start_date": "2026-12-18",
+      "start_date": "2026-12-19",
       "end_date": null,
       "status": "upcoming",
       "url": "https://pokemongo.com/ru/news/pokemongotour-johto-research",
@@ -386,7 +347,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Раскрыты высший теневой Лугиа и высший теневой Хо-Ох!",
-      "start_date": "2027-02-15",
+      "start_date": "2027-02-16",
       "end_date": null,
       "status": "upcoming",
       "url": "https://pokemongo.com/ru/news/apex-reveal",
@@ -410,17 +371,31 @@
       ]
     },
     {
-      "region": "🇺🇸 英文",
-      "region_code": "en",
-      "event_name": "Descubran más de la ciudad durante el Área Silvestre de Pokémon GO: Ciudad de México",
+      "region": "🇵🇱 波蘭",
+      "region_code": "pl",
+      "event_name": "Zdobywajcie PokéCoiny za postępy w ramach przepustki GO Pass: listopad!",
       "start_date": null,
       "end_date": null,
       "status": "unknown",
-      "url": "https://pokemongo.com/en/news/gowa_cdmx_additional_info",
-      "article_slug": "gowa_cdmx_additional_info",
+      "url": "https://pokemongo.com/pl/news/go-pass-november-2026",
+      "article_slug": "go-pass-november-2026",
       "found_in_regions": [
-        "en",
-        "es_mx"
+        "pl",
+        "tr"
+      ]
+    },
+    {
+      "region": "🇹🇷 土耳其",
+      "region_code": "tr",
+      "event_name": "Zdobywajcie PokéCoiny za postępy w ramach przepustki GO Pass: listopad!",
+      "start_date": null,
+      "end_date": null,
+      "status": "unknown",
+      "url": "https://pokemongo.com/tr/news/go-pass-november-2026",
+      "article_slug": "go-pass-november-2026",
+      "found_in_regions": [
+        "pl",
+        "tr"
       ]
     },
     {
