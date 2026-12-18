@@ -1,16 +1,15 @@
 # 🗺️ Pokémon GO 地區限定活動
 
-> 掃描時間：**2026-12-17 01:47**（台灣時間）
+> 掃描時間：**2026-12-18 00:19**（台灣時間）
 > 僅顯示地區限定活動，已結束的不列入
 > 全球性共同活動不列入
 
 | 地區 | 活動名稱 | 起點 | 終點 | 狀態 | 網頁 |
 | ---- | -------- | :--: | :--: | :--: | :--: |
-| 🇺🇸 英文 | Actualización sobre las actividades del viernes en Área Silvestre | 2026-11-06 | — | ✅ 進行中 | [🔗](https://pokemongo.com/en/news/gowildarea-mexicocity-friday-update) |
 | 🌎 拉丁美洲 | Actualización sobre las actividades del viernes en Área Silvestre | 2026-11-06 | — | ✅ 進行中 | [🔗](https://pokemongo.com/es_mx/news/gowildarea-mexicocity-friday-update) |
 | 🇹🇼 台灣 | 《Pokémon GO》將在香港又一城FESTIVAL WALK與訓練家一起展開各式各樣的遊戲內冒險！ | 2026-11-09 | 2027-01-03 | ✅ 進行中 | [🔗](https://pokemongo.com/zh_hant/news/2026hk-fw) |
-| 🇰🇷 韓國 | 올가을 수원에서 만나요! “Pokémon GO 와일드 에리어: 글로벌” 기념 한국 현장 이벤트 | 2026-11-14 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ko/news/ko-gowa-global-on-site-event-2026) |
 | 🌎 拉丁美洲 | Vive una experiencia inmersiva durante Pokémon GO Área Silvestre: | 2026-11-15 | — | ✅ 進行中 | [🔗](https://pokemongo.com/es_mx/news/gowa-global-immersive-exp) |
+| 🇵🇱 波蘭 | Community Day listopad 2026: Pawniard | 2026-11-21 | — | ✅ 進行中 | [🔗](https://pokemongo.com/pl/news/communityday-november-2026-pawniard) |
 | 🌎 拉丁美洲 | Assistam às partidas de Pokémon GO no LAIC 2027, em português! | 2026-11-22 | — | ✅ 進行中 | [🔗](https://pokemongo.com/es_mx/news/pokemon-go-at-laic2027) |
 | 🇧🇷 巴西 | Assistam às partidas de Pokémon GO no LAIC 2027, em português! | 2026-11-22 | — | ✅ 進行中 | [🔗](https://pokemongo.com/pt_br/news/pokemon-go-at-laic2027) |
 | 🇧🇷 巴西 | Celebrem os 10 anos do Pokémon GO em nosso estande na CCXP 2026! | 2026-12-06 | — | ✅ 進行中 | [🔗](https://pokemongo.com/pt_br/news/pokemon-go-at-ccxp2026) |
@@ -22,19 +21,18 @@
 | 🇮🇩 印尼 | Rayakan perjalanan Pikachu di Indonesia bersama Pikachu berkemeja | 2026-12-10 | 2026-12-20 | ✅ 進行中 | [🔗](https://pokemongo.com/id/news/pikachus-indonesia-journey-2026) |
 | 🇺🇸 英文 | 「ポケモンジェット 青」就航記念！ANAと『Pokémon GO』のパートナーシップで、新たな冒険へ飛び立とう！ | 2026-12-11 | 2027-08-31 | ✅ 進行中 | [🔗](https://pokemongo.com/en/news/2026_ana_blue) |
 | 🇯🇵 日本 | 「ポケモンジェット 青」就航記念！ANAと『Pokémon GO』のパートナーシップで、新たな冒険へ飛び立とう！ | 2026-12-11 | 2027-08-31 | ✅ 進行中 | [🔗](https://pokemongo.com/ja/news/2026_ana_blue) |
-| 🇯🇵 日本 | 「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて | 2026-12-17 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update) |
-| 🇷🇺 俄羅斯 | Party Everywhere You GO with Party Play! | 2026-12-17 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/partyplay) |
-| 🇷🇺 俄羅斯 | Отпразднуйте Китайский Новый год 2022, приняв участие в праздничн | 2026-12-17 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/lunar-new-year-event-2022) |
-| 🇷🇺 俄羅斯 | Дневники разработчика: Сезон наследия | 2026-12-17 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/devdiary-dec2021-seasonofheritage) |
-| 🇷🇺 俄羅斯 | Встречайте 2022 год с новогодним событием! | 2026-12-17 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/new-year-2022) |
-| 🇰🇷 韓國 | 화석포켓몬의 세계로 떠나는 특별한 탐험! “포켓몬 화석 박물관 in 광주” 이벤트에서 만나요! | 2026-12-18 | 2027-09-30 | 🔜 即將開始 | [🔗](https://pokemongo.com/ko/news/ko-fossil-museum) |
-| 🇷🇺 俄羅斯 | Meet notable Trainers during Pokémon GO Fest 2024 in Madrid and N | 2026-12-20 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/ru/news/notable-trainer-meet-greet-go-fest-2024) |
-| 🇷🇺 俄羅斯 | Тур Pokémon GO: Джото — специальный квест и многое другое! | 2026-12-20 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/ru/news/pokemongotour-johto-research) |
+| 🇯🇵 日本 | 「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて | 2026-12-18 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update) |
+| 🇰🇷 韓國 | 화석포켓몬의 세계로 떠나는 특별한 탐험! “포켓몬 화석 박물관 in 광주” 이벤트에서 만나요! | 2026-12-18 | 2027-09-30 | ✅ 進行中 | [🔗](https://pokemongo.com/ko/news/ko-fossil-museum) |
+| 🇷🇺 俄羅斯 | Party Everywhere You GO with Party Play! | 2026-12-18 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/partyplay) |
+| 🇷🇺 俄羅斯 | Отпразднуйте Китайский Новый год 2022, приняв участие в праздничн | 2026-12-18 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/lunar-new-year-event-2022) |
+| 🇷🇺 俄羅斯 | Дневники разработчика: Сезон наследия | 2026-12-18 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/devdiary-dec2021-seasonofheritage) |
+| 🇷🇺 俄羅斯 | Встречайте 2022 год с новогодним событием! | 2026-12-18 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/new-year-2022) |
+| 🇷🇺 俄羅斯 | Meet notable Trainers during Pokémon GO Fest 2024 in Madrid and N | 2026-12-21 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/ru/news/notable-trainer-meet-greet-go-fest-2024) |
+| 🇷🇺 俄羅斯 | Тур Pokémon GO: Джото — специальный квест и многое другое! | 2026-12-21 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/ru/news/pokemongotour-johto-research) |
 | 🇺🇸 英文 | A ringing good time awaits on Chingling Hatch Day! | 2026-12-26 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/en/news/chingling-hatch-day-2026) |
-| 🇷🇺 俄羅斯 | Раскрыты высший теневой Лугиа и высший теневой Хо-Ох! | 2027-02-17 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/ru/news/apex-reveal) |
+| 🇷🇺 俄羅斯 | Раскрыты высший теневой Лугиа и высший теневой Хо-Ох! | 2027-02-18 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/ru/news/apex-reveal) |
 | 🇺🇸 英文 | 「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて | — | — | ❓ 日期未知 | [🔗](https://pokemongo.com/en/news/gowildarea-global-2026-osaka-gameplay-update) |
 | 🇵🇱 波蘭 | Zdobywajcie PokéCoiny za postępy w ramach przepustki GO Pass: lis | — | — | ❓ 日期未知 | [🔗](https://pokemongo.com/pl/news/go-pass-november-2026) |
-| 🇹🇷 土耳其 | Zdobywajcie PokéCoiny za postępy w ramach przepustki GO Pass: lis | — | — | ❓ 日期未知 | [🔗](https://pokemongo.com/tr/news/go-pass-november-2026) |
 | 🇷🇺 俄羅斯 | Welcome to Pokémon GO: Tales of Transformation | — | — | ❓ 日期未知 | [🔗](https://pokemongo.com/ru/news/welcome-to-tales-of-transformation) |
 | 🇷🇺 俄羅斯 | Pokémon GO Fest 2025 | — | — | ❓ 日期未知 | [🔗](https://pokemongo.com/ru/news/gofestmaxfinale) |
 | 🇷🇺 俄羅斯 | Valiant Trainers are cordially invited to partake in grand global | — | — | ❓ 日期未知 | [🔗](https://pokemongo.com/ru/news/go-fest-2025-events-announcement) |
