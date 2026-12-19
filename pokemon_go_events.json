@@ -1,7 +1,7 @@
 {
-  "scan_timestamp": "2026-12-18T00:19:51.680692",
-  "scan_date": "2026-12-18",
-  "total": 50,
+  "scan_timestamp": "2026-12-19T00:12:23.815404",
+  "scan_date": "2026-12-19",
+  "total": 48,
   "events": [
     {
       "region": "🌎 拉丁美洲",
@@ -43,34 +43,6 @@
       ]
     },
     {
-      "region": "🇵🇱 波蘭",
-      "region_code": "pl",
-      "event_name": "Community Day listopad 2026: Pawniard",
-      "start_date": "2026-11-21",
-      "end_date": null,
-      "status": "active",
-      "url": "https://pokemongo.com/pl/news/communityday-november-2026-pawniard",
-      "article_slug": "communityday-november-2026-pawniard",
-      "found_in_regions": [
-        "pl",
-        "tr"
-      ]
-    },
-    {
-      "region": "🌎 拉丁美洲",
-      "region_code": "es_mx",
-      "event_name": "Assistam às partidas de Pokémon GO no LAIC 2027, em português!",
-      "start_date": "2026-11-22",
-      "end_date": null,
-      "status": "active",
-      "url": "https://pokemongo.com/es_mx/news/pokemon-go-at-laic2027",
-      "article_slug": "pokemon-go-at-laic2027",
-      "found_in_regions": [
-        "es_mx",
-        "pt_br"
-      ]
-    },
-    {
       "region": "🇧🇷 巴西",
       "region_code": "pt_br",
       "event_name": "Assistam às partidas de Pokémon GO no LAIC 2027, em português!",
@@ -80,7 +52,6 @@
       "url": "https://pokemongo.com/pt_br/news/pokemon-go-at-laic2027",
       "article_slug": "pokemon-go-at-laic2027",
       "found_in_regions": [
-        "es_mx",
         "pt_br"
       ]
     },
@@ -143,19 +114,6 @@
       ]
     },
     {
-      "region": "🇹🇭 泰國",
-      "region_code": "th",
-      "event_name": "เปิดตัว Pokémon Center BANGKOK!",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-30",
-      "status": "active",
-      "url": "https://pokemongo.com/th/news/pokemon-center-bangkok-opens-2026",
-      "article_slug": "pokemon-center-bangkok-opens-2026",
-      "found_in_regions": [
-        "th"
-      ]
-    },
-    {
       "region": "🇺🇸 英文",
       "region_code": "en",
       "event_name": "Rayakan perjalanan Pikachu di Indonesia bersama Pikachu berkemeja batik, Eevee, dan Meltan!",
@@ -212,20 +170,6 @@
       ]
     },
     {
-      "region": "🇯🇵 日本",
-      "region_code": "ja",
-      "event_name": "「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて",
-      "start_date": "2026-12-18",
-      "end_date": null,
-      "status": "active",
-      "url": "https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update",
-      "article_slug": "gowildarea-global-2026-osaka-gameplay-update",
-      "found_in_regions": [
-        "en",
-        "ja"
-      ]
-    },
-    {
       "region": "🇰🇷 韓國",
       "region_code": "ko",
       "event_name": "화석포켓몬의 세계로 떠나는 특별한 탐험! “포켓몬 화석 박물관 in 광주” 이벤트에서 만나요!",
@@ -239,10 +183,24 @@
       ]
     },
     {
+      "region": "🇯🇵 日本",
+      "region_code": "ja",
+      "event_name": "「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて",
+      "start_date": "2026-12-19",
+      "end_date": null,
+      "status": "active",
+      "url": "https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update",
+      "article_slug": "gowildarea-global-2026-osaka-gameplay-update",
+      "found_in_regions": [
+        "en",
+        "ja"
+      ]
+    },
+    {
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Party Everywhere You GO with Party Play!",
-      "start_date": "2026-12-18",
+      "start_date": "2026-12-19",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/partyplay",
@@ -255,7 +213,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Отпразднуйте Китайский Новый год 2022, приняв участие в праздничном событии Pokémon GO",
-      "start_date": "2026-12-18",
+      "start_date": "2026-12-19",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/lunar-new-year-event-2022",
@@ -268,7 +226,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Дневники разработчика: Сезон наследия",
-      "start_date": "2026-12-18",
+      "start_date": "2026-12-19",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/devdiary-dec2021-seasonofheritage",
@@ -281,7 +239,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Встречайте 2022 год с новогодним событием!",
-      "start_date": "2026-12-18",
+      "start_date": "2026-12-19",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/new-year-2022",
@@ -294,7 +252,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Meet notable Trainers during Pokémon GO Fest 2024 in Madrid and New York City",
-      "start_date": "2026-12-21",
+      "start_date": "2026-12-22",
       "end_date": null,
       "status": "upcoming",
       "url": "https://pokemongo.com/ru/news/notable-trainer-meet-greet-go-fest-2024",
@@ -307,7 +265,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Тур Pokémon GO: Джото — специальный квест и многое другое!",
-      "start_date": "2026-12-21",
+      "start_date": "2026-12-22",
       "end_date": null,
       "status": "upcoming",
       "url": "https://pokemongo.com/ru/news/pokemongotour-johto-research",
@@ -330,10 +288,23 @@
       ]
     },
     {
+      "region": "🇺🇸 英文",
+      "region_code": "en",
+      "event_name": "Reshiram and the Lucky Trinket ring in the new year on the GO Pass: January!",
+      "start_date": "2027-02-02",
+      "end_date": "2027-02-07",
+      "status": "upcoming",
+      "url": "https://pokemongo.com/en/news/go-pass-january-2027",
+      "article_slug": "go-pass-january-2027",
+      "found_in_regions": [
+        "en"
+      ]
+    },
+    {
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Раскрыты высший теневой Лугиа и высший теневой Хо-Ох!",
-      "start_date": "2027-02-18",
+      "start_date": "2027-02-19",
       "end_date": null,
       "status": "upcoming",
       "url": "https://pokemongo.com/ru/news/apex-reveal",
@@ -359,12 +330,12 @@
     {
       "region": "🇵🇱 波蘭",
       "region_code": "pl",
-      "event_name": "Zdobywajcie PokéCoiny za postępy w ramach przepustki GO Pass: listopad!",
+      "event_name": "Doprecyzowanie dotyczące zbierania pieczątek podczas wydarzenia GO Wild Area",
       "start_date": null,
       "end_date": null,
       "status": "unknown",
-      "url": "https://pokemongo.com/pl/news/go-pass-november-2026",
-      "article_slug": "go-pass-november-2026",
+      "url": "https://pokemongo.com/pl/news/go-wild-area-stamp-rally-details-2026",
+      "article_slug": "go-wild-area-stamp-rally-details-2026",
       "found_in_regions": [
         "pl"
       ]
