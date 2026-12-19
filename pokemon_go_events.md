@@ -1,6 +1,6 @@
 # 🗺️ Pokémon GO 地區限定活動
 
-> 掃描時間：**2026-12-19 00:12**（台灣時間）
+> 掃描時間：**2026-12-19 23:48**（台灣時間）
 > 僅顯示地區限定活動，已結束的不列入
 > 全球性共同活動不列入
 
@@ -21,9 +21,9 @@
 | 🇰🇷 韓國 | 화석포켓몬의 세계로 떠나는 특별한 탐험! “포켓몬 화석 박물관 in 광주” 이벤트에서 만나요! | 2026-12-18 | 2027-09-30 | ✅ 進行中 | [🔗](https://pokemongo.com/ko/news/ko-fossil-museum) |
 | 🇯🇵 日本 | 「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて | 2026-12-19 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update) |
 | 🇷🇺 俄羅斯 | Party Everywhere You GO with Party Play! | 2026-12-19 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/partyplay) |
-| 🇷🇺 俄羅斯 | Отпразднуйте Китайский Новый год 2022, приняв участие в праздничн | 2026-12-19 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/lunar-new-year-event-2022) |
 | 🇷🇺 俄羅斯 | Дневники разработчика: Сезон наследия | 2026-12-19 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/devdiary-dec2021-seasonofheritage) |
-| 🇷🇺 俄羅斯 | Встречайте 2022 год с новогодним событием! | 2026-12-19 | — | ✅ 進行中 | [🔗](https://pokemongo.com/ru/news/new-year-2022) |
+| 🇷🇺 俄羅斯 | Отпразднуйте Китайский Новый год 2022, приняв участие в праздничн | 2026-12-20 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/ru/news/lunar-new-year-event-2022) |
+| 🇷🇺 俄羅斯 | Встречайте 2022 год с новогодним событием! | 2026-12-20 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/ru/news/new-year-2022) |
 | 🇷🇺 俄羅斯 | Meet notable Trainers during Pokémon GO Fest 2024 in Madrid and N | 2026-12-22 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/ru/news/notable-trainer-meet-greet-go-fest-2024) |
 | 🇷🇺 俄羅斯 | Тур Pokémon GO: Джото — специальный квест и многое другое! | 2026-12-22 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/ru/news/pokemongotour-johto-research) |
 | 🇺🇸 英文 | A ringing good time awaits on Chingling Hatch Day! | 2026-12-26 | — | 🔜 即將開始 | [🔗](https://pokemongo.com/en/news/chingling-hatch-day-2026) |
