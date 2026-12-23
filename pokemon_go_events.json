@@ -1,6 +1,6 @@
 {
-  "scan_timestamp": "2026-12-22T02:38:21.644614",
-  "scan_date": "2026-12-22",
+  "scan_timestamp": "2026-12-23T01:09:52.212833",
+  "scan_date": "2026-12-23",
   "total": 47,
   "events": [
     {
@@ -172,7 +172,7 @@
       "region": "🇯🇵 日本",
       "region_code": "ja",
       "event_name": "「Pokémon GO ワイルドエリア：グローバル」開催期間中の大阪・難波エリアにおけるゲームプレイについて",
-      "start_date": "2026-12-22",
+      "start_date": "2026-12-23",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ja/news/gowildarea-global-2026-osaka-gameplay-update",
@@ -186,7 +186,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Party Everywhere You GO with Party Play!",
-      "start_date": "2026-12-22",
+      "start_date": "2026-12-23",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/partyplay",
@@ -199,7 +199,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Отпразднуйте Китайский Новый год 2022, приняв участие в праздничном событии Pokémon GO",
-      "start_date": "2026-12-22",
+      "start_date": "2026-12-23",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/lunar-new-year-event-2022",
@@ -212,7 +212,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Дневники разработчика: Сезон наследия",
-      "start_date": "2026-12-22",
+      "start_date": "2026-12-23",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/devdiary-dec2021-seasonofheritage",
@@ -225,37 +225,11 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Встречайте 2022 год с новогодним событием!",
-      "start_date": "2026-12-22",
+      "start_date": "2026-12-23",
       "end_date": null,
       "status": "active",
       "url": "https://pokemongo.com/ru/news/new-year-2022",
       "article_slug": "new-year-2022",
-      "found_in_regions": [
-        "ru"
-      ]
-    },
-    {
-      "region": "🇷🇺 俄羅斯",
-      "region_code": "ru",
-      "event_name": "Meet notable Trainers during Pokémon GO Fest 2024 in Madrid and New York City",
-      "start_date": "2026-12-25",
-      "end_date": null,
-      "status": "upcoming",
-      "url": "https://pokemongo.com/ru/news/notable-trainer-meet-greet-go-fest-2024",
-      "article_slug": "notable-trainer-meet-greet-go-fest-2024",
-      "found_in_regions": [
-        "ru"
-      ]
-    },
-    {
-      "region": "🇷🇺 俄羅斯",
-      "region_code": "ru",
-      "event_name": "Тур Pokémon GO: Джото — специальный квест и многое другое!",
-      "start_date": "2026-12-25",
-      "end_date": null,
-      "status": "upcoming",
-      "url": "https://pokemongo.com/ru/news/pokemongotour-johto-research",
-      "article_slug": "pokemongotour-johto-research",
       "found_in_regions": [
         "ru"
       ]
@@ -271,6 +245,32 @@
       "article_slug": "chingling-hatch-day-2026",
       "found_in_regions": [
         "en"
+      ]
+    },
+    {
+      "region": "🇷🇺 俄羅斯",
+      "region_code": "ru",
+      "event_name": "Meet notable Trainers during Pokémon GO Fest 2024 in Madrid and New York City",
+      "start_date": "2026-12-26",
+      "end_date": null,
+      "status": "upcoming",
+      "url": "https://pokemongo.com/ru/news/notable-trainer-meet-greet-go-fest-2024",
+      "article_slug": "notable-trainer-meet-greet-go-fest-2024",
+      "found_in_regions": [
+        "ru"
+      ]
+    },
+    {
+      "region": "🇷🇺 俄羅斯",
+      "region_code": "ru",
+      "event_name": "Тур Pokémon GO: Джото — специальный квест и многое другое!",
+      "start_date": "2026-12-26",
+      "end_date": null,
+      "status": "upcoming",
+      "url": "https://pokemongo.com/ru/news/pokemongotour-johto-research",
+      "article_slug": "pokemongotour-johto-research",
+      "found_in_regions": [
+        "ru"
       ]
     },
     {
@@ -290,7 +290,7 @@
       "region": "🇷🇺 俄羅斯",
       "region_code": "ru",
       "event_name": "Раскрыты высший теневой Лугиа и высший теневой Хо-Ох!",
-      "start_date": "2027-02-22",
+      "start_date": "2027-02-23",
       "end_date": null,
       "status": "upcoming",
       "url": "https://pokemongo.com/ru/news/apex-reveal",
